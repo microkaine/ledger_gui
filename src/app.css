@@ -1,0 +1,137 @@
+html {
+    --xs: 4rem;
+    --s: 8rem;
+    --m: 12rem;
+    --l: 16rem;
+    --xl: 20rem;
+    --xxl: 24rem;
+
+    --placeholder-text-color: rgba(0,0,0,0.25);
+    --text-color: black;
+
+    --color-primary: rgb(33, 78, 123);
+    --color-secondary: rgb(29, 48, 67);
+    --color-accent: rgb(0, 128, 255);
+    --color-bg: white;
+    --color-bg1: rgb(21, 167, 60);
+    --color-red: rgb(255, 91, 91);
+
+    --color-dark: black;
+    --color-gray1: rgba(0,0,0,0.5);
+    --color-gray2: rgba(0,0,0,0.2);
+    --color-gray3: rgba(0,0,0,0.1);
+    --color-bright: white;
+
+    --layout-padding: var(--xl);
+
+    background: var(--color-bg);
+}
+
+* {
+    font-family: Fira Code, monospace;
+    font-size: var(--xl);
+    color: var(--text-color);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box; /* Чтобы padding не раздувал блоки */
+}
+
+body {
+  margin: 0; /* Убираем лишние отступы у страницы */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%; /* Чтобы картинки не вылезали за края */
+
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}
+
+input, button, textarea, select {
+    border: 1px solid black;
+    background: var(--color-bg);
+
+    width: 100%;
+    height: 40rem; 
+    padding: var(--xs);
+    
+    transition: all 0.1s;
+
+    &::placeholder {
+        text-align: center;
+        color: var(--placeholder-text-color);
+    }
+
+    &:focus {
+        border-radius: 0;
+    
+        &::placeholder {
+            color: transparent;
+        }
+    }
+}
+
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+button:active {
+    background: var(--color-primary);
+    color: var(--color-bg);
+}
+
+button.text-link {
+    all: unset;
+    display: inline;
+    cursor: pointer;
+    color: var(--link-color);
+    text-decoration: underline;
+    width: max-content;
+
+    &:focus-visible {
+        outline: 2rem solid black;
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+a.text-link {
+    all: unset;
+    display: inline;
+    cursor: pointer;
+    color: var(--link-color);
+    text-decoration: underline;
+    width: max-content;
+
+    &:focus-visible {
+        outline: 2rem solid black;
+    }
+}
+
+@font-face {
+    font-family: 'Fira Code';
+    src: url('fonts/FiraCode.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+  
+
+
